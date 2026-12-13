@@ -1,0 +1,11 @@
+{
+  "name": "clouddesk",
+  "private": true,
+  "scripts": {
+    "deploy": "serverless deploy",
+    "remove": "serverless remove"
+  },
+  "devDependencies": {
+    "serverless": "^4.0.0"
+  }
+}
